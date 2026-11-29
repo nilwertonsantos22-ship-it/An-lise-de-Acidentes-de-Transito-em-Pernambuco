@@ -2,7 +2,7 @@
 # Projeto de Banco de Dados — Análise de Acidentes de Trânsito em Pernambuco
 
 **Disciplina:** Banco de Dados I  
-**Professor:** Esp. Pedro Paz  
+**Professor:** Pedro Paz  
 **Instituição:** AESA / CESA — Arcoverde  
 **Curso:** Tecnologia em Análise e Desenvolvimento de Sistemas  
 **Ano:** 2026
